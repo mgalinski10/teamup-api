@@ -1,0 +1,52 @@
+# Compiled class files
+*.class
+
+# JAR/WAR/EAR/ZIP archives
+*.jar
+*.war
+*.ear
+*.zip
+
+# Build output directories
+target/
+build/
+out/
+
+# Maven
+.mvn/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+
+# Gradle
+.gradle/
+gradle-wrapper.jar
+
+# IDE - IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# IDE - Eclipse
+.classpath
+.project
+.settings/
+
+# IDE - VS Code
+.vscode/
+
+# Logs
+*.log
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
+
+# Images tmp storage
+
+uploads/
